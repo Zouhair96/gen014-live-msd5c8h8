@@ -1,0 +1,19 @@
+{
+  "stack": "java-spring-boot",
+  "language_version": "21",
+  "framework_version": "4.1.0",
+  "tools": [
+    "github-actions"
+  ],
+  "branches": {
+    "preset": "github-flow",
+    "deploy": "main"
+  },
+  "deploy": {
+    "port": 8080,
+    "healthcheck": null,
+    "env_required": []
+  },
+  "aiops_version": "1.0",
+  "generated_at": "2026-08-03T11:29:07.278Z"
+}
